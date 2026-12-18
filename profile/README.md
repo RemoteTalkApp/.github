@@ -1,7 +1,8 @@
-<a href="https://remotetalkapp.com/#demo"><img src="https://raw.githubusercontent.com/RemoteTalkApp/RemoteTalk/37eefb4d6e89a442f78a0933b590e638763101b2/assets/poster-en.jpg" width="100%" alt="RemoteTalk Basic for macOS. Talk to your terminal. Watch the 24-second demo."></a>
+<a href="https://remotetalkapp.com/#demo"><img src="https://raw.githubusercontent.com/RemoteTalkApp/RemoteTalk/f992e420fda104a50ed469fc3bf49c6ef65cd46d/assets/poster-en.jpg" width="100%" alt="RemoteTalk Basic for macOS. Talk to your terminal. Watch the 32-second Basic demo."></a>
 
 <p align="center">
-  <a href="https://remotetalkapp.com/#demo"><strong>Watch the 24-second demo</strong></a> ·
+  <a href="https://remotetalkapp.com/#demo"><strong>Watch the 32-second Basic demo</strong></a> ·
+  <a href="https://remotetalkapp.com/#pro-demo">Watch the 43-second Pro demo</a> ·
   <a href="https://github.com/RemoteTalkApp/RemoteTalk#build-and-run">Build RemoteTalk Basic</a> ·
   <a href="https://github.com/RemoteTalkApp/RemoteTalk/blob/main/README.zh-CN.md">中文指南</a>
 </p>
