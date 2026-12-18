@@ -1,4 +1,4 @@
-<a href="https://remotetalkapp.com/#demo"><img src="https://raw.githubusercontent.com/RemoteTalkApp/RemoteTalk/f3336092c625644743e830adad2ebbf4f071408c/assets/poster-en.jpg" width="100%" alt="RemoteTalk Basic for macOS. Talk to your terminal. Watch the 24-second demo."></a>
+<a href="https://remotetalkapp.com/#demo"><img src="https://raw.githubusercontent.com/RemoteTalkApp/RemoteTalk/37eefb4d6e89a442f78a0933b590e638763101b2/assets/poster-en.jpg" width="100%" alt="RemoteTalk Basic for macOS. Talk to your terminal. Watch the 24-second demo."></a>
 
 <p align="center">
   <a href="https://remotetalkapp.com/#demo"><strong>Watch the 24-second demo</strong></a> ·
@@ -17,6 +17,6 @@ Hold the mic button and speak. Release it to put a draft in your terminal. Tap *
 
 **[RemoteTalk Basic](https://github.com/RemoteTalkApp/RemoteTalk)** is free and open source under the MIT license. Build it on an Apple silicon Mac with macOS 14 or later. On-device dictation works without an API key or an extra input method.
 
-**[RemoteTalk Pro](https://remotetalkapp.com/#editions)** adds project dictionaries, context-aware corrections and optional AI cleanup. The Pro software license covers the app only. Pro is in private testing.
+**[RemoteTalk Pro](https://remotetalkapp.com/#editions)** adds custom correction rules, project dictionaries, context-aware corrections and optional AI cleanup. The Pro software license covers the app only. Pro is in private testing.
 
 [Website](https://remotetalkapp.com/) · [Report an issue](https://github.com/RemoteTalkApp/RemoteTalk/issues) · [support@remotetalkapp.com](mailto:support@remotetalkapp.com)
