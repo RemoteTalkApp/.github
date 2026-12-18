@@ -1,4 +1,4 @@
-<a href="https://remotetalkapp.com/#demo"><img src="https://raw.githubusercontent.com/RemoteTalkApp/RemoteTalk/98523b26e999fa50a4f0f1ebf57066aea50b0ecf/assets/poster-en.jpg" width="100%" alt="RemoteTalk Basic for macOS. Talk to your terminal. Watch the 24-second demo."></a>
+<a href="https://remotetalkapp.com/#demo"><img src="https://raw.githubusercontent.com/RemoteTalkApp/RemoteTalk/f3336092c625644743e830adad2ebbf4f071408c/assets/poster-en.jpg" width="100%" alt="RemoteTalk Basic for macOS. Talk to your terminal. Watch the 24-second demo."></a>
 
 <p align="center">
   <a href="https://remotetalkapp.com/#demo"><strong>Watch the 24-second demo</strong></a> ·
@@ -10,9 +10,10 @@
 
 RemoteTalk is a **macOS app** for dictating prompts to **Codex CLI** and **Claude Code**. Bring your own [compatible Bluetooth voice remote](https://remotetalkapp.com/#compatibility).
 
-> Fix the login timeout and rerun the tests.
+> Fix the login timeout.<br>
+> Run the tests again.
 
-Hold the mic button and speak. Release it to put a draft in your terminal. Make any edits, then press **OK** to send the prompt to your coding agent.
+Hold the mic button and speak. Release it to put a draft in your terminal. Tap **Home** to start a new line and dictate the next part. Review both lines, then press **OK** on your remote to submit.
 
 **[RemoteTalk Basic](https://github.com/RemoteTalkApp/RemoteTalk)** is free and open source under the MIT license. Build it on an Apple silicon Mac with macOS 14 or later. On-device dictation works without an API key or an extra input method.
 
